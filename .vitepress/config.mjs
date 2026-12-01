@@ -82,7 +82,6 @@ export default defineConfig({
           text: "通用教程",
           collapsed: false,
           items: [
-            { text: "序言", link: "/generic/before_we_start" },
             { text: "设备参数", link: "/generic/specs"},
             { text: "版本目录", link: "/generic/versions"},
             {
