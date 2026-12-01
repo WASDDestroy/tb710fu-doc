@@ -85,11 +85,6 @@ export default defineConfig({
             { text: "序言", link: "/generic/before_we_start" },
             { text: "设备参数", link: "/generic/specs"},
             { text: "版本目录", link: "/generic/versions"},
-            { text: "解锁 Bootloader", link: "/generic/flash_unlocked_device" },
-            { text: "锁定 Bootloader", link: "/generic/lock_bootloader" },
-            { text: "全量备份 (必做) ⭐", link: "/generic/before_flashing" },
-            { text: "刷 Root (Ramdisk)", link: "/generic/root_your_device_lkm" },
-            { text: "救砖", link: "/generic/unbrick_device" },
             {
               text: "保留用户数据和 Root 权限进行系统增量更新",
               link: "/generic/update_while_keeping_root",

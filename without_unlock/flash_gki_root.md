@@ -7,7 +7,7 @@ output: word_document
 GKI Root 对于官方和第三方 ROM 都适用。
 
 > [!warning]
-> 您是否已经阅读了 [重要警告](./important_warns.md) 和 [解锁 Bootloader 刷机](../generic/flash_unlocked_device.md)？
+> 您是否已经阅读了 [重要警告](./important_warns.md) 和 [解锁 Bootloader 刷机](/lenovo/qualcomm/flash_unlocked_device)？
 
 ---
 
@@ -29,7 +29,7 @@ GKI Root 对于官方和第三方 ROM 都适用。
 ![正显示电池标记的平板](../media/without_unlock/image28.webp)
 
 > [!tip]
-> 如果上面的步骤不生效，将平板开机，[打开 USB 调试](../generic/flash_unlocked_device.md#unlock-usb-debugging)，电脑[安装 ADB 工具](../generic/flash_unlocked_device.md#unlock-install-adb)，然后在电脑端按组合键 `Win+R` 打开"运行"对话框，输入 `cmd`，打开命令提示符，输入`adb reboot edl`，即可重启到 9008 模式。
+> 如果上面的步骤不生效，将平板开机，[打开 USB 调试](/lenovo/qualcomm/flash_unlocked_device#unlock-usb-debugging)，电脑[安装 ADB 工具](/lenovo/qualcomm/flash_unlocked_device#unlock-install-adb)，然后在电脑端按组合键 `Win+R` 打开"运行"对话框，输入 `cmd`，打开命令提示符，输入`adb reboot edl`，即可重启到 9008 模式。
 
 设备管理器出现如下图红线划出的 `9008 结尾的设备`就证明进入 9008 模式成功。
 ![设备管理器出现 9008 设备](../media/without_unlock/image29.webp)

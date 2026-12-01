@@ -57,7 +57,7 @@ MT 的界面，左侧为内置存储空间，右侧已经导航到了/data 文�
 1. 将设备重启到 9008 模式：关机， **按住** 音量加，并插入数据线，设备应当先显示充电符号，并在几秒钟后黑屏，且电脑发出插入设备的提示音。这时可以 **松开音量键** ，准备在电脑端发送引导。
 
 > [!tip]
-> 如果无法进入，将平板开机，[打开 USB 调试](../generic/flash_unlocked_device.md#unlock-usb-debugging)，电脑上[安装 ADB 工具](../generic/flash_unlocked_device.md#unlock-install-adb)，然后在电脑上输入命令`adb reboot edl`即可进入 9008 模式。
+> 如果无法进入，将平板开机，[打开 USB 调试](/lenovo/qualcomm/flash_unlocked_device#unlock-usb-debugging)，电脑上[安装 ADB 工具](/lenovo/qualcomm/flash_unlocked_device#unlock-install-adb)，然后在电脑上输入命令`adb reboot edl`即可进入 9008 模式。
 
 发送引导方式：
 

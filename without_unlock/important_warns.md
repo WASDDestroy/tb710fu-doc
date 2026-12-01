@@ -25,7 +25,7 @@ output: word_document
 
 3. 如果任何步骤遇到问题，请先参考[常见问题解答](../generic/faq.md)、善用本站搜索功能、优秀的搜索引擎和 AI，并注意搜索方式和提示词写法。实在无法解决再前往社区[提问](../../generic_knowledge/how_to_ask.md)。
 
-4. 刷写任何分区镜像前请先备份 **完整** 底层！如何备份请移步[刷机前必做](../generic/before_flashing.md)。
+4. 刷写任何分区镜像前请先备份 **完整** 底层！如何备份请移步[刷机前必做](/lenovo/qualcomm/before_flashing)。
 
    你的备份十分重要。
 

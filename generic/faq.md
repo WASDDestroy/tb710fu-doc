@@ -34,7 +34,7 @@ output: word_document
 > [!tip]
 > 建议使用刷机匣提供的驱动，它不会产生签名问题。
 >
-> 如果你不会安装，跳转到 [安装驱动](./flash_unlocked_device.md#unlock-install-driver) 进行学习。
+> 如果你不会安装，跳转到 [安装驱动](/lenovo/qualcomm/flash_unlocked_device#unlock-install-driver) 进行学习。
 
 1. 设备是否已经完全关机？请使用组合键**电源+音量减**强制重启设备。
 
@@ -63,7 +63,7 @@ output: word_document
 
 观察设备管理器，如果 Windows 提示有 900e 设备连接，说明设备分区受到了严重损坏，此时按键组合法可能无法令设备进入 9008 模式。请使用工程线强制进入 9008 模式，通过刷入备份的镜像恢复设备。
 
-如果你没有备份，就用官方 9008 包当中的镜像，[救砖教程](./unbrick_device.md)。
+如果你没有备份，就用官方 9008 包当中的镜像，[救砖教程](/lenovo/qualcomm/unbrick_device)。
 
 ## 问：刷镜像时怎么确定插槽？
 
@@ -110,9 +110,9 @@ output: word_document
 
 ## 问：欸，怎么我 ADB 命令全报错了？怎么执行了之后没反应？
 
-先看看 `ADB` 和 `fastboot` 工具是不是没装上，[这里](./flash_unlocked_device.md#unlock-install-adb)有详细的 `ADB` 安装步骤。
+先看看 `ADB` 和 `fastboot` 工具是不是没装上，[这里](/lenovo/qualcomm/flash_unlocked_device#unlock-install-adb)有详细的 `ADB` 安装步骤。
 
-如果 `ADB` 已正确安装，检查一下命令是否错误，再看看 USB 连接是否正常， [USB 调试](./flash_unlocked_device.md#unlock-usb-debugging) 是否开启。
+如果 `ADB` 已正确安装，检查一下命令是否错误，再看看 USB 连接是否正常， [USB 调试](/lenovo/qualcomm/flash_unlocked_device#unlock-usb-debugging) 是否开启。
 
 ## 问：为什么刷机之后卡第一屏了？
 
